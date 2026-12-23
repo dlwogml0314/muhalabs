@@ -2,6 +2,14 @@
 
 MUHA Labs(AEGIS & RankCore) 공식 통합 포털 — 정적 HTML/CSS 단일 페이지 (빌드·외부 CDN 없음).
 
+## 호스팅
+
+- **Vercel Hobby (무료)** 프로젝트 `muhalabs` ← 이 GitHub 저장소 `dlwogml0314/muhalabs` `main` 자동 배포
+- DNS (내도메인.한국): **A `@` → `216.198.79.1`** + **TXT `_vercel` → `vc-domain-verify=muhalabs.kro.kr,f7ac3ebf46c14e450f60`**
+- HTTPS: Vercel 자동 발급 (Google Trust Services, `CN=muhalabs.kro.kr`, ~2027-03-23) · http → https 308
+- (GitHub Pages의 커스텀 도메인 인증서가 `bad_authz`로 막혀 Vercel로 서빙한다. GitHub Pages는 기본 주소 `dlwogml0314.github.io/muhalabs/`로만 남아 있다.)
+- 도메인 만료: 2027-03-23 (내도메인.한국 `[수정]`에서 연장)
+
 ## 구성
 
 - `index.html` — 히어로 · RankCore / AEGIS 카드 · MUHA Labs 소개 · 공식 서버 CTA · 푸터
@@ -10,7 +18,6 @@ MUHA Labs(AEGIS & RankCore) 공식 통합 포털 — 정적 HTML/CSS 단일 페�
   - `muha-labs-logo.png` ← `work/muha-labs-icon/muha-labs-logo-3.png`
   - `rankcore-og.png` ← `RankCore/src/web/public/rankcore-og.png`
   - `aegis-og.png` ← `AEGIS/public/og/aegis-og.png`
-- `CNAME` — GitHub Pages 커스텀 도메인 `muhalabs.kro.kr`
 
 ## 링크
 
@@ -25,3 +32,8 @@ MUHA Labs(AEGIS & RankCore) 공식 통합 포털 — 정적 HTML/CSS 단일 페�
 | 공식 서버 | https://discord.gg/vA9V9wpdy6 |
 
 내부 `/admin`·수치·비밀값은 넣지 않는다. 기존 `rankcore.kro.kr` · `aegisbot.kro.kr` 주소와 OAuth 콜백은 그대로 둔다.
+
+## 검증·스크린샷
+
+- `documents/muhalabs-hub-switcher-2026-12-23.png` — 허브(① ②) + RankCore 사이드바 스위처(③) · 개요 AEGIS 교차 카드(④) 라이브 검증 합본
+- RankCore 커밋 `2d8a86f`(스위처·교차 카드·허브 링크) · `8f68050`(한디리 연동), `npm test` 400/400
