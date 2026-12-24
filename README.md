@@ -12,10 +12,13 @@ MUHA Labs(AEGIS & RankCore) 공식 통합 포털 — 정적 HTML/CSS 단일 페�
 
 ## 구성
 
-- `index.html` — 히어로 · RankCore / AEGIS 카드 · MUHA Labs 소개 · 공식 서버 CTA · 푸터
+- `index.html` — 히어로 · RankCore / AEGIS 카드 · Before→After 비교 · 작동 흐름 인포그래픽 2종 · 최신 명령어 한 장 요약 2종(접기/펼치기) · MUHA Labs 소개 · 공식 서버 CTA · 푸터
 - `style.css` — 다크 네이비 + 인디고(RankCore) · 에메랄드(AEGIS) 브랜드 톤, 모바일 대응
-- `assets/` — 기존 브랜드 자산 그대로 재사용 (새 이미지 생성 없음)
-  - `muha-labs-logo.png` ← `work/muha-labs-icon/muha-labs-logo-3.png`
+- `favicon.svg` · `favicon-16.png` · `favicon-32.png` · `favicon.ico` · `apple-touch-icon-180.png` · `icon-512.png` — 브랜드 팩 v7 허브 아이콘 세트(루트)
+- `assets/muhalabs-og.png` — v7 OG 이미지 1200×630 (`og:image` · `twitter:image`)
+- `assets/v7/` — `before-after-compare.png`, `aegis-ticket-flow.png`, `rankcore-sync-flow.png`, `aegis-commands-latest.png`, `rankcore-commands-latest.png`
+- `assets/` — 이전 브랜드 자산 (새 이미지 생성 없음)
+  - `muha-labs-logo.png` ← `work/muha-labs-icon/muha-labs-logo-3.png` (v7 아이콘 적용 후 참조 안 함)
   - `rankcore-og.png` ← `RankCore/src/web/public/rankcore-og.png`
   - `aegis-og.png` ← `AEGIS/public/og/aegis-og.png`
 
