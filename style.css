@@ -209,6 +209,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .trust-badge.free { color: #ffe28a; background: rgba(245, 184, 61, .12); border-color: rgba(245, 184, 61, .35); }
 .trust-badge.ko { color: #9fb0ff; background: rgba(91, 108, 255, .13); border-color: rgba(91, 108, 255, .35); }
 .trust-badge.coop { color: #7decc8; background: rgba(16, 185, 129, .13); border-color: rgba(16, 185, 129, .35); }
+.trust-badge.verified { color: #aeb9ff; background: rgba(88, 101, 242, .16); border-color: rgba(88, 101, 242, .45); }
 
 .hero-stage { position: relative; display: grid; place-items: center; min-height: 360px; }
 .stage-ring { position: absolute; border-radius: 999px; border: 1px solid rgba(148, 163, 214, .16); }
@@ -387,6 +388,34 @@ ul { margin: 0; padding: 0; list-style: none; }
 .why-card h3 { font-size: 16.5px; font-weight: 800; letter-spacing: -.02em; }
 .why-card p { font-size: 13.5px; line-height: 1.7; color: var(--text-2); }
 
+/* ── 자주 묻는 질문 (FAQ) ─────────────────────────── */
+.faq-grid { display: grid; gap: 10px; max-width: 860px; margin: 0 auto; }
+.faq-card {
+  border-radius: var(--r-lg); overflow: hidden;
+  background: var(--surface); border: 1px solid var(--border);
+  transition: border-color .2s, box-shadow .2s;
+}
+.faq-card[open] { border-color: rgba(148, 163, 214, .42); box-shadow: 0 24px 60px -40px rgba(91, 108, 255, .55); }
+.faq-card summary {
+  display: flex; align-items: center; gap: 12px;
+  padding: 16px 18px; cursor: pointer; list-style: none;
+  -webkit-user-select: none; user-select: none;
+}
+.faq-card summary::-webkit-details-marker { display: none; }
+.faq-card summary:hover { background: rgba(255, 255, 255, .03); }
+.faq-q { font-size: 14.5px; font-weight: 800; letter-spacing: -.01em; line-height: 1.5; }
+.faq-toggle {
+  margin-left: auto; flex: none; width: 22px; height: 22px; border-radius: 999px;
+  border: 1px solid var(--border); background: rgba(255, 255, 255, .03); position: relative;
+}
+.faq-toggle::before, .faq-toggle::after {
+  content: ""; position: absolute; left: 50%; top: 50%; background: #aeb9ff; transform: translate(-50%, -50%);
+}
+.faq-toggle::before { width: 10px; height: 2px; }
+.faq-toggle::after { width: 2px; height: 10px; transition: opacity .15s; }
+.faq-card[open] .faq-toggle::after { opacity: 0; }
+.faq-a { padding: 0 18px 16px; font-size: 13.5px; line-height: 1.75; color: var(--text-2); word-break: keep-all; }
+
 /* ── 서버 밴드 ────────────────────────────────────── */
 .server-band {
   position: relative; overflow: hidden;
@@ -452,6 +481,9 @@ ul { margin: 0; padding: 0; list-style: none; }
   .cmd-card summary { padding: 14px 14px; gap: 10px; flex-wrap: wrap; }
   .cmd-toggle { margin-left: 0; }
   .cmd-body { padding: 0 10px 12px; }
+
+  .faq-card summary { padding: 14px 14px; }
+  .faq-a { padding: 0 14px 14px; }
 
   .server-band { padding: 24px 18px; }
   .server-band .btn { width: 100%; }

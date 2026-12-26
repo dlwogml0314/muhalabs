@@ -12,7 +12,10 @@ MUHA Labs(AEGIS & RankCore) 공식 통합 포털 — 정적 HTML/CSS 단일 페�
 
 ## 구성
 
-- `index.html` — 히어로 · RankCore / AEGIS 카드 · Before→After 비교 · 작동 흐름 인포그래픽 2종 · 최신 명령어 한 장 요약 2종(접기/펼치기) · MUHA Labs 소개 · 공식 서버 CTA · 푸터
+- `index.html` — 히어로 · RankCore / AEGIS 카드 · Before→After 비교 · 작동 흐름 인포그래픽 2종 · 최신 명령어 한 장 요약 2종(접기/펼치기) · MUHA Labs 소개 · FAQ · 공식 서버 CTA · 푸터 (+ `<head>` SEO 메타·OG·JSON-LD Organizational/SoftwareApplication/FAQPage)
+- `llms.txt` — AI 크롤러용 표준 요약(AI 검색 최적화, GEO). `/llms.txt`로 서빙, `index.html` `<link rel="alternate">`로 연결
+- `robots.txt` — 전체 허용 + AI 검색 크롤러(GPTBot·OAI-SearchBot·ClaudeBot·PerplexityBot·Google-Extended 등) 허용 + Sitemap 안내
+- `sitemap.xml` — 공개 페이지 URL(`2026-12-27` 기준)
 - `style.css` — 다크 네이비 + 인디고(RankCore) · 에메랄드(AEGIS) 브랜드 톤, 모바일 대응
 - `favicon.svg` · `favicon-16.png` · `favicon-32.png` · `favicon.ico` · `apple-touch-icon-180.png` · `icon-512.png` — 브랜드 팩 v7 허브 아이콘 세트(루트)
 - `assets/muhalabs-og.png` — v7 OG 이미지 1200×630 (`og:image` · `twitter:image`)

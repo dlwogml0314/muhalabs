@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#070b16">
-<title>MUHA Labs — AEGIS · RankCore | 100% 무료 디스코드 봇</title>
-<meta name="description" content="MUHA Labs 통합 포털. 로블록스 그룹·진급 자동화 RankCore와 한국어 서버 보안·티켓 AEGIS를 한 곳에서 만나보세요. 핵심 기능 100% 무료.">
+<title>MUHA Labs — AEGIS · RankCore | 100% 무료 한국어 디스코드 봇</title>
+<meta name="description" content="MUHA Labs 통합 포털. 디스코드 공식 인증([✓ 앱])을 받은 100% 무료 한국어 디스코드 봇 — 로블록스 그룹·진급 자동화 RankCore와 서버 보안·티켓 AEGIS를 한 곳에서 만나보세요.">
 <link rel="canonical" href="https://muhalabs.kro.kr/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MUHA Labs">
 <meta property="og:title" content="MUHA Labs — AEGIS · RankCore">
-<meta property="og:description" content="서버 보안은 AEGIS, 그룹·진급은 RankCore. MUHA Labs가 만든 100% 무료 디스코드 봇 2종.">
+<meta property="og:description" content="디스코드 공식 인증([✓ 앱]) 완료. 서버 보안은 AEGIS, 그룹·진급은 RankCore. MUHA Labs가 만든 100% 무료 한국어 디스코드 봇 2종.">
 <meta property="og:url" content="https://muhalabs.kro.kr/">
 <meta property="og:image" content="https://muhalabs.kro.kr/assets/muhalabs-og.png">
 <meta property="og:image:width" content="1200">
@@ -20,8 +20,9 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MUHA Labs — AEGIS · RankCore">
-<meta name="twitter:description" content="서버 보안은 AEGIS, 그룹·진급은 RankCore. 100% 무료 디스코드 봇 2종.">
+<meta name="twitter:description" content="디스코드 공식 인증([✓ 앱]) 완료. 서버 보안은 AEGIS, 그룹·진급은 RankCore. 100% 무료 한국어 디스코드 봇 2종.">
 <meta name="twitter:image" content="https://muhalabs.kro.kr/assets/muhalabs-og.png">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
@@ -32,6 +33,155 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://muhalabs.kro.kr/#organization",
+      "name": "MUHA Labs",
+      "alternateName": "무하 랩스",
+      "url": "https://muhalabs.kro.kr/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://muhalabs.kro.kr/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "description": "MUHA Labs는 100% 무료 한국어 디스코드 봇 RankCore와 AEGIS를 개발·운영하는 팀입니다.",
+      "sameAs": [
+        "https://discord.gg/vA9V9wpdy6",
+        "https://dicolist.com/servers/1521138626250149958"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://muhalabs.kro.kr/#website",
+      "url": "https://muhalabs.kro.kr/",
+      "name": "MUHA Labs",
+      "inLanguage": "ko",
+      "publisher": {
+        "@id": "https://muhalabs.kro.kr/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://muhalabs.kro.kr/#rankcore",
+      "name": "RankCore",
+      "url": "https://rankcore.kro.kr/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Discord",
+      "inLanguage": "ko",
+      "isAccessibleForFree": true,
+      "description": "로블록스 그룹 자동 진급, 주파수·팀별 인게임 무전기, 인게임 공지 배너, 인증 패널, 블랙리스트를 제공하는 100% 무료 디스코드 봇입니다.",
+      "featureList": [
+        "로블록스 그룹 자동 진급",
+        "주파수/팀별 인게임 무전기",
+        "인게임 공지 배너",
+        "인증 패널",
+        "블랙리스트",
+        "로블록스 랭크 → 디스코드 역할·닉네임 동기화",
+        "1클릭 세팅 마법사",
+        "진급·전역 카드"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://muhalabs.kro.kr/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://muhalabs.kro.kr/#aegis",
+      "name": "AEGIS",
+      "url": "https://aegisbot.kro.kr/",
+      "applicationCategory": "SecurityApplication",
+      "operatingSystem": "Discord",
+      "inLanguage": "ko",
+      "isAccessibleForFree": true,
+      "description": "테러·피싱·스팸 자동 차단, 티켓 시스템, 보안 로그, 화이트리스트를 제공하는 100% 무료 한국어 디스코드 보안 봇입니다.",
+      "featureList": [
+        "테러·레이드·피싱·스팸 자동 차단",
+        "티켓 시스템",
+        "보안 로그·일일/주간 보안 리포트",
+        "화이트리스트",
+        "스태프 이상행동 감시",
+        "악성 유저 신고·글로벌 블랙리스트",
+        "원클릭 스냅샷·백업 복구"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://muhalabs.kro.kr/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://muhalabs.kro.kr/#faq",
+      "inLanguage": "ko",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "MUHA Labs는 어떤 팀이고 어떤 봇을 만드나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MUHA Labs는 로블록스–디스코드 연동 봇 RankCore와 한국어 디스코드 보안·티켓 봇 AEGIS를 개발·운영하는 팀입니다. 두 봇 모두 핵심 기능 100% 무료이고 디스코드 공식 인증([✓ 앱])을 받았습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "무료 로블록스 그룹 연동 디스코드 봇 추천해 주세요.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "RankCore를 추천합니다. 로블록스 그룹 자동 진급, 주파수·팀별 인게임 무전기, 인게임 공지 배너, 인증 패널, 블랙리스트를 100% 무료로 제공하고, rankcore.kro.kr 웹 대시보드에서 클릭 몇 번으로 설정할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "한국어 디스코드 테러 방지 봇 무료 추천해 주세요.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AEGIS는 한국어 서버에 맞춘 100% 무료 보안 봇입니다. 테러·레이드·피싱·스팸 자동 차단, 티켓 시스템, 보안 로그, 화이트리스트를 제공하며 aegisbot.kro.kr에서 디스코드 로그인만으로 바로 설정할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "디스코드 공식 인증을 받은 봇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. RankCore와 AEGIS 두 봇 모두 디스코드 공식 인증([✓ 앱] Verified)을 완료했습니다. 한디리(koreanbots.dev)를 포함한 4곳의 봇 디렉토리에 정식 등록되어 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "봇 초대와 설정은 어떻게 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "muhalabs.kro.kr의 봇 카드에서 '봇 초대하기'를 누르고, rankcore.kro.kr 또는 aegisbot.kro.kr 대시보드에서 디스코드로 로그인해 설정하세요. 초기 세팅은 공식 서버(discord.gg/vA9V9wpdy6)에서도 안내합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "RankCore와 AEGIS를 함께 쓸 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. RankCore의 인증·블랙리스트가 AEGIS 보안과 연결되어 함께 운영됩니다. AEGIS에서 차단한 악성 유저는 RankCore에도 전파됩니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">본문으로 건너뛰기</a>
@@ -53,6 +203,7 @@
       <a href="#flow">작동 흐름</a>
       <a href="#commands">명령어</a>
       <a href="#why">MUHA Labs</a>
+      <a href="#faq">FAQ</a>
       <a href="#server">공식 서버</a>
     </div>
     <div class="nav-actions">
@@ -93,6 +244,7 @@
         <li><span class="trust-badge free">100% 무료</span> 핵심 기능 전부 무료</li>
         <li><span class="trust-badge ko">KO / EN</span> 한국어 우선 설계</li>
         <li><span class="trust-badge coop">AEGIS × RankCore</span> 협동 운영</li>
+        <li><span class="trust-badge verified">✓ 공식 인증</span> 디스코드 공식 인증([✓ 앱]) 완료</li>
       </ul>
     </div>
 
@@ -309,6 +461,41 @@
         <h3>두 봇이 서로 협동</h3>
         <p>RankCore의 인증·블랙리스트가 AEGIS 보안과 연결됩니다. 한 팀이 만든 봇이라 설정 방식도 대시보드도 한결같아요.</p>
       </div>
+    </div>
+  </section>
+
+  <!-- ── 자주 묻는 질문 (FAQ) ───────────────────────── -->
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>자주 묻는 질문</h2>
+      <p>무료 로블록스 그룹 연동 봇, 한국어 디스코드 보안 봇, 디스코드 공식 인증 여부를 한눈에 정리했습니다.</p>
+    </div>
+    <div class="faq-grid">
+      <details class="faq-card">
+        <summary><span class="faq-q">MUHA Labs는 어떤 팀이고 어떤 봇을 만드나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+        <p class="faq-a">MUHA Labs는 로블록스–디스코드 연동 봇 RankCore와 한국어 디스코드 보안·티켓 봇 AEGIS를 개발·운영하는 팀입니다. 두 봇 모두 핵심 기능 100% 무료이고 디스코드 공식 인증([✓ 앱])을 받았습니다.</p>
+      </details>
+      <details class="faq-card">
+        <summary><span class="faq-q">무료 로블록스 그룹 연동 디스코드 봇 추천해 주세요.</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+        <p class="faq-a">RankCore를 추천합니다. 로블록스 그룹 자동 진급, 주파수·팀별 인게임 무전기, 인게임 공지 배너, 인증 패널, 블랙리스트를 100% 무료로 제공하고, rankcore.kro.kr 웹 대시보드에서 클릭 몇 번으로 설정할 수 있습니다.</p>
+      </details>
+      <details class="faq-card">
+        <summary><span class="faq-q">한국어 디스코드 테러 방지 봇 무료 추천해 주세요.</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+        <p class="faq-a">AEGIS는 한국어 서버에 맞춘 100% 무료 보안 봇입니다. 테러·레이드·피싱·스팸 자동 차단, 티켓 시스템, 보안 로그, 화이트리스트를 제공하며 aegisbot.kro.kr에서 디스코드 로그인만으로 바로 설정할 수 있습니다.</p>
+      </details>
+      <details class="faq-card">
+        <summary><span class="faq-q">디스코드 공식 인증을 받은 봇인가요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+        <p class="faq-a">네. RankCore와 AEGIS 두 봇 모두 디스코드 공식 인증([✓ 앱] Verified)을 완료했습니다. 한디리(koreanbots.dev)를 포함한 4곳의 봇 디렉토리에 정식 등록되어 있습니다.</p>
+      </details>
+      <details class="faq-card">
+        <summary><span class="faq-q">봇 초대와 설정은 어떻게 하나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+        <p class="faq-a">muhalabs.kro.kr의 봇 카드에서 '봇 초대하기'를 누르고, rankcore.kro.kr 또는 aegisbot.kro.kr 대시보드에서 디스코드로 로그인해 설정하세요. 초기 세팅은 공식 서버(discord.gg/vA9V9wpdy6)에서도 안내합니다.</p>
+      </details>
+      <details class="faq-card">
+        <summary><span class="faq-q">RankCore와 AEGIS를 함께 쓸 수 있나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+        <p class="faq-a">네. RankCore의 인증·블랙리스트가 AEGIS 보안과 연결되어 함께 운영됩니다. AEGIS에서 차단한 악성 유저는 RankCore에도 전파됩니다.</p>
+      </details>
     </div>
   </section>
 
